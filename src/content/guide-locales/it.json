@@ -91,18 +91,18 @@
       "operator": "Comune di Edimburgo",
       "history": "La collezione di monumenti e osservatori classici della collina contribuì a plasmare la reputazione di Edimburgo come Atene del Nord. La vetta mostra come finisce la griglia della Città Nuova sul crinale.",
       "access": "Fermata all'aperto gratuita. L'accesso segue qualsiasi gate postato o chiusura temporanea.",
-      "route": "Salire da Waterloo Place, circondare i monumenti della vetta, quindi seguire il percorso firmato indietro verso Regent Road.",
+      "route": "Sali da Waterloo Place, fai il giro dei monumenti in cima e scendi lungo il sentiero segnalato verso Regent Road.",
       "photoTip": "Guarda a ovest lungo Princes Street dalla cima. Tenere lontano dai bordi delle scogliere e lasciare i sentieri aperti.",
       "detail": {
-        "tagline": "Il crinale dove Edimburgo incontra il suo skyline",
-        "background": "Calton Hill divenne un'ambientazione per osservatori e memoriali classici mentre Edimburgo si espanse verso est. Gli edifici collinari si trovano in piccoli gruppi, quindi le lacune tra di loro sono importanti per la vista come i monumenti stessi.",
-        "details": "Dalla terrazza ovest, seguire la linea retta di Princes Street verso il castello. Mentre si gira intorno alla cima, la vista cambia da blocchi di città compatti a Seggiolino di Artù e la Firth of Forth.",
-        "firstStop": "Inizia con la vista a ovest sopra Waterloo Place prima di attraversare il Nelson e monumenti nazionali.",
-        "finalStop": "Proseguire verso la recinzione dell'Osservatorio della Città, poi tornare attraverso un percorso firmato che si adatta al vostro piede.",
-        "transport": "Da Waverley utilizzare il lato Princes Street e continuare oltre Waterloo Place. Confrontare i passaggi firmati e i percorsi si avvicinano a Regent Road prima di salire.",
-        "advice": "La vetta è esposta al vento. Tempo di budget per la salita e verificare se una fermata interna al Collettivo è aperta se si desidera un riparo.",
-        "question": "Mi serve un biglietto per la collina?",
-        "answer": "I sentieri della collina pubblica sono gratuiti. Edifici individuali, tour e mostre possono avere il proprio sistema di apertura."
+        "tagline": "Edimburgo dall’alto fino all’estuario del Forth",
+        "background": "Con l’espansione di Edimburgo verso est, a Calton Hill sorsero osservatori e monumenti di ispirazione classica. Tra un edificio e l’altro si aprono nuove vedute della città.",
+        "details": "Dalla terrazza ovest lo sguardo segue Princes Street fino al castello. Girando intorno alla cima si vedono Arthur’s Seat e l’estuario del Forth.",
+        "firstStop": "Parti dal belvedere sopra Waterloo Place, poi raggiungi il monumento a Nelson e il Monumento Nazionale.",
+        "finalStop": "Prosegui fino al vecchio osservatorio cittadino e scendi lungo un sentiero segnalato.",
+        "transport": "Dalla stazione di Waverley esci verso Princes Street e prosegui fino a Waterloo Place. Da lì puoi salire per la scalinata segnalata o prendere il sentiero da Regent Road.",
+        "advice": "In cima tira vento. Calcola il tempo per la salita. Per una pausa al coperto, passa alla galleria Collective durante l’orario di apertura.",
+        "question": "Serve un biglietto per salire a Calton Hill?",
+        "answer": "I sentieri pubblici sono gratuiti. Edifici, visite guidate e mostre hanno orari e condizioni di accesso propri."
       },
       "visit": {
         "kind": "Vista sulla collina pubblica e sullo skyline",
@@ -247,7 +247,7 @@
       "visit": {
         "kind": "Galleria d'arte nazionale e collezione scozzese",
         "duration": "60–120 minuti",
-        "hours": "Le gallerie nazionali sono generalmente aperte ogni giorno dalle 10:00 alle 17:00. Controllare la vacanza e le ore speciali di esposizione separatamente.",
+        "hours": "Aperta tutti i giorni dalle 10:00 alle 17:00. Ultimo ingresso alle 16:45.",
         "admission": "L'ingresso generale è gratuito. Una carica temporanea di mostre.",
         "access": "Gli ingressi del Mound e del giardino si avvicinano da diversi livelli. Controllare la mappa di accesso dell'operatore per la porta appropriata.",
         "experience": "Dare la Galleria Nazionale la propria fermata sul Mound. La collezione scozzese offre un punto di partenza forte, mentre i diversi ingressi mostrano come il museo è costruito nel pendio dei giardini."
@@ -1553,6 +1553,10 @@
     "Princes Street and The Mound, Edinburgh EH2": "Princes Street / The Mound, Edimburgo EH2",
     "More visitor guides": "Altre guide alla visita",
     "Open on Google Maps": "Apri su Google Maps",
-    "Getting here": "Come arrivare"
+    "Getting here": "Come arrivare",
+    "What does it cost to visit?": "Quanto costa la visita?",
+    "How much time should I allow?": "Quanto tempo conviene prevedere?",
+    "What should I know about access?": "Cosa devo sapere sull’accesso?",
+    "Where should I stop for photos?": "Dove conviene fermarsi per scattare foto?"
   }
 }
