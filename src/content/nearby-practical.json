@@ -66,15 +66,16 @@
     "hours": "Collective lists Wednesday–Sunday 10:00–16:00, closed Monday and Tuesday. Check programmes and holiday changes.",
     "admission": "General gallery admission is free. Individual events may have separate terms.",
     "access": "The last leg climbs Calton Hill. Collective explains accessible drop-off and entry options on its visit page.",
-    "experience": "Start with the geometry of the dome and temple-front buildings in the courtyard. Allow a separate spell for the current art exhibition rather than assuming the historic astronomy spaces all have the same public access."
+    "experience": "Start with the geometry of the dome and temple-front buildings in the courtyard. Allow a separate spell for the current art exhibition rather than assuming the historic astronomy spaces all have the same public access.",
+    "hoursUrl": "https://www.collective-edinburgh.art/visit/"
   },
   "national-gallery": {
     "kind": "National art gallery and Scottish collection",
     "duration": "60–120 minutes",
-    "hours": "The National galleries are generally open daily 10:00–17:00. Check holiday and special exhibition hours separately.",
+    "hours": "Open daily 10:00–17:00. Last admission is 16:45.",
     "admission": "General admission is free. Some temporary exhibitions charge.",
     "access": "The Mound and garden entrances approach from different levels. Check the operator’s access map for the appropriate door.",
-    "hoursUrl": "https://www.nationalgalleries.org/visit",
+    "hoursUrl": "https://www.nationalgalleries.org/visit/scottish-national-gallery",
     "experience": "Give the National Gallery its own stop on the Mound. The Scottish collection provides a strong starting point, while the different entrances show how the museum is built into the gardens’ slope."
   },
   "portrait-gallery": {
@@ -125,7 +126,8 @@
     "hours": "National Trust for Scotland currently lists the house as closed for conservation. Consult the operator before planning an indoor visit.",
     "admission": "The house is normally ticketed when open. The public pavement view of the terrace is free.",
     "access": "The north terrace can be viewed from the public perimeter without entering the house or central garden.",
-    "experience": "Read the long north terrace of Charlotte Square from the opposite pavement before looking for No. 7. When interior visiting resumes, use the contrast between reception rooms and work areas to understand how one household occupied the building."
+    "experience": "Read the long north terrace of Charlotte Square from the opposite pavement before looking for No. 7. When interior visiting resumes, use the contrast between reception rooms and work areas to understand how one household occupied the building.",
+    "hoursUrl": "https://www.nts.org.uk/visit/places/georgian-house/planning-your-visit"
   },
   "dean-village": {
     "kind": "Residential river valley and former mill settlement",
