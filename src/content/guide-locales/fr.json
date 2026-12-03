@@ -91,18 +91,18 @@
       "operator": "Conseil municipal d’Édimbourg",
       "history": "La collection de monuments et observatoires classiques des collines a contribué à façonner Edimbourg la réputation d'Athènes du Nord. Le sommet montre comment la grille de New Town se termine à la crête.",
       "access": "Arrêt extérieur gratuit. L'accès suit les portes affichées ou les fermetures temporaires.",
-      "route": "Montez de Waterloo Place, encerclez les monuments du sommet, puis suivez la route signée en direction de Regent Road.",
+      "route": "Montez depuis Waterloo Place, faites le tour des monuments du sommet, puis redescendez vers Regent Road par le sentier balisé.",
       "photoTip": "Regardez vers l'ouest le long de la rue Princes depuis le chemin du sommet. Gardez les bords des falaises à l'écart et laissez les sentiers ouverts.",
       "detail": {
-        "tagline": "La crête où Edimbourg rencontre son skyline",
-        "background": "Calton Hill est devenu un décor pour les observatoires et les mémoriaux classiques à mesure qu'Edimbourg s'étend vers l'est. Les bâtiments au sommet de la colline se tiennent en petits groupes, de sorte que les écarts entre eux sont aussi importants pour les vues que les monuments eux-mêmes.",
-        "details": "De la terrasse ouest, suivre la ligne droite de la rue Princes vers le château. Autour du sommet, la vue passe des blocs compacts à Arthurs Seat et au Firth of Forth.",
-        "firstStop": "Commencez par la vue vers l'ouest au-dessus de Waterloo Place avant de traverser les monuments Nelson et National.",
-        "finalStop": "Continuez vers l'enceinte de l'Observatoire de la Ville, puis revenez par un itinéraire signé qui vous convient.",
-        "transport": "De Waverley, utilisez le côté rue Princes et continuez devant Waterloo Place. Comparez les étapes et les approches de chemin signées sur Regent Road avant de monter.",
-        "advice": "Le sommet est exposé au vent. Le temps nécessaire à la montée et vérifier si un arrêt intérieur chez Collective est ouvert si vous voulez un abri.",
-        "question": "J'ai besoin d'un billet pour la colline ?",
-        "answer": "Les sentiers publics de colline sont gratuits. Les bâtiments individuels, les visites guidées et les expositions peuvent avoir leurs propres dispositions d'ouverture."
+        "tagline": "Un panorama d’Édimbourg jusqu’à l’estuaire du Forth",
+        "background": "Avec l’expansion d’Édimbourg vers l’est, Calton Hill a accueilli des observatoires et des monuments d’inspiration classique. Les espaces entre les édifices ouvrent autant de perspectives sur la ville.",
+        "details": "Depuis la terrasse ouest, suivez du regard Princes Street jusqu’au château. En contournant le sommet, vous verrez apparaître Arthur’s Seat et l’estuaire du Forth.",
+        "firstStop": "Commencez par le belvédère au-dessus de Waterloo Place, puis rejoignez le monument Nelson et le monument national.",
+        "finalStop": "Poursuivez jusqu’à l’ancien observatoire municipal, puis redescendez par un sentier balisé.",
+        "transport": "Depuis la gare de Waverley, sortez côté Princes Street et continuez jusqu’à Waterloo Place. De là, montez par l’escalier balisé ou rejoignez le chemin depuis Regent Road.",
+        "advice": "Le sommet est exposé au vent. Prévoyez du temps pour la montée et, pour une pause à l’abri, passez par la galerie Collective pendant ses heures d’ouverture.",
+        "question": "Faut-il un billet pour monter à Calton Hill ?",
+        "answer": "Les sentiers publics sont gratuits. Les bâtiments, visites guidées et expositions suivent leurs propres horaires et conditions d’accès."
       },
       "visit": {
         "kind": "Point de vue public sur la colline et les skylines",
@@ -247,7 +247,7 @@
       "visit": {
         "kind": "Galerie nationale d'art et collection écossaise",
         "duration": "60 à 120 minutes",
-        "hours": "Les galeries nationales sont généralement ouvertes tous les jours de 10:00 à 17:00. Vérifiez séparément les heures de vacances et les heures d'exposition spéciales.",
+        "hours": "Ouvert tous les jours de 10 h à 17 h. Dernière entrée à 16 h 45.",
         "admission": "L'admission générale est gratuite. Certaines expositions temporaires sont payantes.",
         "access": "Les entrées de monticule et de jardin s'approchent de différents niveaux. Vérifiez la carte d'accès de l'opérateur pour la porte appropriée.",
         "experience": "Donnez à la National Gallery son propre arrêt sur la Mound. La collection écossaise offre un point de départ fort, tandis que les différentes entrées montrent comment le musée est construit dans les jardins."
@@ -1553,6 +1553,10 @@
     "Princes Street and The Mound, Edinburgh EH2": "Princes Street / The Mound, Édimbourg EH2",
     "More visitor guides": "Autres guides de visite",
     "Open on Google Maps": "Ouvrir sur Google Maps",
-    "Getting here": "Comment venir"
+    "Getting here": "Comment venir",
+    "What does it cost to visit?": "Combien coûte la visite ?",
+    "How much time should I allow?": "Combien de temps prévoir ?",
+    "What should I know about access?": "Que faut-il savoir sur les conditions d’accès ?",
+    "Where should I stop for photos?": "Où s’arrêter pour prendre des photos ?"
   }
 }
