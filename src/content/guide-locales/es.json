@@ -69,7 +69,7 @@
         "tagline": "Una fortaleza en la cresta del casco antiguo",
         "background": "La posición estratégica del castillo ha moldeado su uso como residencia real, guarnición y fortaleza militar. Sus edificios fueron añadidos y retrabajados durante siglos, lo que explica por qué una pequeña capilla medieval se encuentra cerca de los rangos militares posteriores y los interiores formales reales.",
         "details": "Compare el enfoque defensivo en la entrada con los espacios cerrados superiores. Cerca de Crown Square, mira cómo los edificios forman un tribunal, aunque la roca y sus defensas dictan el diseño más amplio.",
-        "firstStop": "Desde la explanada, pase por la entrada con boletos y trabaje cuesta arriba por la ruta firmada.",
+        "firstStop": "Desde la explanada, cruza el acceso con entrada y sigue el recorrido señalizado cuesta arriba.",
         "finalStop": "Dar al castillo superior y Crown Square su propia parada. En el camino de regreso, tome el enfoque inferior al Museo Nacional de Guerra si eso está en su itinerario.",
         "transport": "La estación de tren de Waverley y la parada de tranvía de Princes Street están por debajo de Castlehill. El enfoque final a través del mercado de césped y la explanada es cuesta arriba.",
         "advice": "Reserve un billete temporizado si su horario es fijo, y compruebe la guía de acceso del castillo para grados empinados, pavimento desigual y el punto de llegada más adecuado.",
@@ -91,18 +91,18 @@
       "operator": "Ayuntamiento de Edimburgo",
       "history": "La colección de monumentos y observatorios clásicos de la colina ayudó a moldear la reputación de Edimburgo como la Atenas del Norte. La cumbre muestra cómo termina la rejilla de la Ciudad Nueva en la cresta.",
       "access": "Parada libre al aire libre. El acceso sigue las puertas publicadas o los cierres temporales.",
-      "route": "Sube desde Waterloo Place, rodea los monumentos de la cumbre, luego sigue la ruta firmada hacia Regent Road.",
+      "route": "Sube desde Waterloo Place, rodea los monumentos de la cima y baja por el sendero señalizado hacia Regent Road.",
       "photoTip": "Mira hacia el oeste por la calle Princes desde el camino de la cumbre. Mantenerse alejado de los bordes del acantilado y dejar los caminos abiertos.",
       "detail": {
-        "tagline": "La cresta donde Edimburgo se encuentra con su horizonte",
-        "background": "Calton Hill se convirtió en un escenario para observatorios y memoriales clásicos mientras Edimburgo se expandió hacia el este. Los edificios montañosos se encuentran en pequeños grupos, por lo que las brechas entre ellos son tan importantes para las vistas como los propios monumentos.",
-        "details": "Desde la terraza oeste, siga la línea recta de Princes Street hacia el castillo. A medida que recorres la cumbre, la vista cambia de bloques compactos de la ciudad a la Sede de Arthur y el Firth of Forth.",
-        "firstStop": "Comience con la vista hacia el oeste por encima de Waterloo Place antes de cruzar a los monumentos nacionales y Nelson.",
-        "finalStop": "Continúe hacia el recinto del Observatorio de la Ciudad, luego regrese por una ruta firmada que se adapte a su pie.",
-        "transport": "Desde Waverley utilizar el lado de Princes Street y continuar más allá de Waterloo Place. Compare los pasos firmados y los enfoques de ruta en Regent Road antes de subir.",
-        "advice": "La cumbre está expuesta al viento. Tiempo de presupuesto para la subida y comprobar si una parada cubierta en Colectivo está abierta si desea refugio.",
-        "question": "¿Necesito un boleto para la colina?",
-        "answer": "Los senderos públicos de las colinas son libres. Los edificios, tours y exposiciones individuales pueden tener sus propios arreglos de apertura."
+        "tagline": "Vistas de Edimburgo hasta el estuario del Forth",
+        "background": "Cuando Edimburgo creció hacia el este, en Calton Hill se levantaron observatorios y monumentos de estilo clásico. Los espacios entre ellos abren distintas vistas sobre la ciudad.",
+        "details": "Desde la terraza oeste, sigue con la vista Princes Street hasta el castillo. Al rodear la cima se ven Arthur’s Seat y el estuario del Forth.",
+        "firstStop": "Empieza en el mirador que queda por encima de Waterloo Place y sigue hasta el monumento a Nelson y el Monumento Nacional.",
+        "finalStop": "Continúa hasta el antiguo Observatorio Municipal y baja por un sendero señalizado.",
+        "transport": "Sal de la estación de Waverley por el lado de Princes Street y sigue hasta Waterloo Place. Desde allí puedes subir por las escaleras señalizadas o seguir el camino que parte de Regent Road.",
+        "advice": "La cima está expuesta al viento. Reserva tiempo para subir y, si quieres descansar a cubierto, pasa por la galería Collective durante su horario de apertura.",
+        "question": "¿Necesito entrada para subir a Calton Hill?",
+        "answer": "Los senderos públicos son gratuitos. Los edificios, las visitas guiadas y las exposiciones tienen sus propios horarios y condiciones de acceso."
       },
       "visit": {
         "kind": "Cerro público y mirador de horizonte",
@@ -247,7 +247,7 @@
       "visit": {
         "kind": "Galería de arte nacional y colección escocesa",
         "duration": "60 a 120 minutos",
-        "hours": "Las galerías nacionales generalmente están abiertas todos los días de 10:00 a 17:00. Compruebe las vacaciones y horas especiales de exposición por separado.",
+        "hours": "Abre todos los días de 10:00 a 17:00. Último acceso a las 16:45.",
         "admission": "La admisión general es gratuita. Algunas exposiciones temporales cobran.",
         "access": "Las entradas del montículo y del jardín se acercan desde diferentes niveles. Compruebe el mapa de acceso del operador para la puerta adecuada.",
         "experience": "Dar a la Galería Nacional su propia parada en el montículo. La colección escocesa ofrece un punto de partida fuerte, mientras que las diferentes entradas muestran cómo se construye el museo en la pendiente de los jardines."
@@ -1553,6 +1553,10 @@
     "Princes Street and The Mound, Edinburgh EH2": "Princes Street / The Mound, Edimburgo EH2",
     "More visitor guides": "Más guías de visita",
     "Open on Google Maps": "Abrir en Google Maps",
-    "Getting here": "Cómo llegar"
+    "Getting here": "Cómo llegar",
+    "What does it cost to visit?": "¿Cuánto cuesta la visita?",
+    "How much time should I allow?": "¿Cuánto tiempo conviene reservar?",
+    "What should I know about access?": "¿Qué debo saber sobre el acceso?",
+    "Where should I stop for photos?": "¿Dónde conviene parar para hacer fotos?"
   }
 }
