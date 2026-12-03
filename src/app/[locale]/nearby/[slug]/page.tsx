@@ -75,6 +75,14 @@ export default async function Page(props: Props) {
     else photos.unshift({ ...place.extraPhoto, caption: copy?.caption ?? place.extraPhoto.caption });
   }
   const heroImage = photos[0].path;
+  const questions = [
+    { question: detail.question, answer: detail.answer },
+    { question: t('How do I get there by public transport?'), answer: detail.transport },
+    { question: t('What does it cost to visit?'), answer: visit.admission, link: { href: '#tickets', label: t('Admission and tickets') } },
+    { question: t('How much time should I allow?'), answer: visit.duration, link: { href: '#walking', label: t('Suggested walking route') } },
+    { question: t('What should I know about access?'), answer: visit.access, link: { href: '#transport', label: t('Getting there') } },
+    { question: t('Where should I stop for photos?'), answer: copy?.photoTip ?? place.photoTip },
+  ];
   const anchorLinks = [
     ['about', 'About'],
     ['plan', 'Basic information'],
@@ -231,14 +239,17 @@ export default async function Page(props: Props) {
             </GuideSection>
 
             <GuideSection id="faq" title={t('Frequently asked questions')}>
-              <details className="rounded-xl border p-4" style={{ borderColor: 'var(--border-color)' }}>
-                <summary className="cursor-pointer font-medium">{detail.question}</summary>
-                <p className="mt-3">{detail.answer}</p>
-              </details>
-              <details className="rounded-xl border p-4" style={{ borderColor: 'var(--border-color)' }}>
-                <summary className="cursor-pointer font-medium">{t('How do I get there by public transport?')}</summary>
-                <p className="mt-3">{detail.transport}</p>
-              </details>
+              {questions.map(({ question, answer, link }) => (
+                <details key={question} className="rounded-xl border p-4" style={{ borderColor: 'var(--border-color)' }}>
+                  <summary className="cursor-pointer font-medium">{question}</summary>
+                  <p className="mt-3">{answer}</p>
+                  {link && (
+                    <a href={link.href} className="mt-2 inline-block underline" style={{ color: 'var(--accent)' }}>
+                      {link.label}
+                    </a>
+                  )}
+                </details>
+              ))}
             </GuideSection>
 
             <GuideSection id="staying" title={t('Where to stay')}>

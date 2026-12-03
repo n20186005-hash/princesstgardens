@@ -91,18 +91,18 @@
       "operator": "Rada Miasta Edynburga",
       "history": "Kolekcja zabytków i obserwatoriów na wzgórzu pomogła ukształtować reputację Edynburga jako Ateny Północy. Szczyt pokazuje, jak sieć Nowego Miasta kończy się na wzgórzu.",
       "access": "Darmowy przystanek na zewnątrz. Dostęp jest zgodny z wszelkimi przekazanymi bramami lub tymczasowymi zamknięciami.",
-      "route": "Wspiąć się z Waterloo Place, okrążyć zabytki szczytu, a następnie śledzić podpisaną trasę z powrotem do Regent Road.",
+      "route": "Wejdź od Waterloo Place, obejdź pomniki na szczycie i zejdź oznakowaną ścieżką w stronę Regent Road.",
       "photoTip": "Spójrz na zachód wzdłuż ulicy Princes Street od ścieżki szczytu. Trzymaj się z dala od krawędzi klifu i zostaw otwarte ścieżki.",
       "detail": {
-        "tagline": "Grzbiet, w którym Edynburg spotyka się ze swoim panoramą",
-        "background": "Calton Hill stał się miejscem obserwatoriów i zabytków klasycznych, kiedy Edynburg rozwinął się na wschód. Budynki na wzgórzach znajdują się w małych grupach, więc przepaść między nimi jest równie ważna dla widoków, jak i dla samych zabytków.",
-        "details": "Z zachodniego tarasu, wzdłuż linii prostej ulicy Princes w kierunku zamku. Kiedy okrążasz szczyt, widok zmienia się z kompaktowych bloków miejskich na Arthur 's Seat i Firth of Forth.",
-        "firstStop": "Zacznij od zachodniego widoku nad Waterloo Place przed przejściem do Nelsona i zabytków narodowych.",
-        "finalStop": "Kontynuuj w kierunku komory Obserwatorium Miasta, a następnie wróć podpisaną trasą, która pasuje do Twojej pozycji.",
-        "transport": "Od Waverley korzystać z ulicy Princes Street i kontynuować obok Waterloo Place. Porównaj podpisane kroki i ścieżki podejścia na Regent Road przed pójściem w górę.",
-        "advice": "Szczyt jest wystawiony na wiatr. Czas budżetu na wspinaczkę i sprawdzić, czy kryty przystanek w Kolektyw jest otwarty, jeśli chcesz schronienie.",
-        "question": "Potrzebuję biletu na wzgórze?",
-        "answer": "Publiczne ścieżki są za darmo. Indywidualne budynki, wycieczki i wystawy mogą mieć własne rozwiązania otwierające."
+        "tagline": "Panorama Edynburga aż po zatokę Firth of Forth",
+        "background": "Gdy Edynburg rozrastał się na wschód, na Calton Hill powstały obserwatoria i pomniki inspirowane architekturą klasyczną. Prześwity między budowlami otwierają kolejne widoki na miasto.",
+        "details": "Z zachodniego tarasu widać Princes Street i zamek. Po drugiej stronie szczytu rozciąga się widok na Arthur’s Seat i Firth of Forth.",
+        "firstStop": "Zacznij od punktu widokowego nad Waterloo Place, a następnie przejdź do pomnika Nelsona i Pomnika Narodowego.",
+        "finalStop": "Idź dalej do dawnego obserwatorium miejskiego i zejdź oznakowaną ścieżką.",
+        "transport": "Wyjdź ze stacji Waverley w stronę Princes Street i idź do Waterloo Place. Stamtąd prowadzą oznakowane schody. Możesz też podejść ścieżką od Regent Road.",
+        "advice": "Na szczycie wieje. Zostaw sobie czas na podejście, a jeśli chcesz odpocząć pod dachem, zajrzyj do galerii Collective w godzinach otwarcia.",
+        "question": "Czy potrzebuję biletu na Calton Hill?",
+        "answer": "Publiczne ścieżki są bezpłatne. Budynki, wycieczki z przewodnikiem i wystawy mają własne godziny i zasady wstępu."
       },
       "visit": {
         "kind": "Publiczne wzgórze i punkt widokowy na horyzoncie",
@@ -247,7 +247,7 @@
       "visit": {
         "kind": "Krajowa galeria sztuki i kolekcja szkocka",
         "duration": "60- 120 minut",
-        "hours": "Galerie narodowe są zazwyczaj otwarte codziennie o 10:00-17:00. Sprawdź wakacje i specjalne godziny wystawiennicze oddzielnie.",
+        "hours": "Codziennie od 10:00 do 17:00. Ostatnie wejście o 16:45.",
         "admission": "Wstęp ogólny jest wolny. Kilka tymczasowych wystaw jest naładowanych.",
         "access": "Wejścia Kopiec i ogród zbliżają się z różnych poziomów. Sprawdź mapę dostępu operatora w poszukiwaniu odpowiednich drzwi.",
         "experience": "Daj Galerii Narodowej swój własny przystanek na Kopiec. Szkocka kolekcja stanowi silny punkt wyjścia, podczas gdy różne wejścia pokazują, w jaki sposób muzeum jest budowane na stoku ogrodów."
@@ -1553,6 +1553,10 @@
     "Princes Street and The Mound, Edinburgh EH2": "Princes Street / The Mound, Edynburg EH2",
     "More visitor guides": "Więcej przewodników",
     "Open on Google Maps": "Otwórz na mapach Google",
-    "Getting here": "Dojazd"
+    "Getting here": "Dojazd",
+    "What does it cost to visit?": "Ile kosztuje wizyta?",
+    "How much time should I allow?": "Ile czasu warto przeznaczyć na zwiedzanie?",
+    "What should I know about access?": "Co warto wiedzieć o dojściu i dostępności?",
+    "Where should I stop for photos?": "Gdzie warto zatrzymać się na zdjęcia?"
   }
 }

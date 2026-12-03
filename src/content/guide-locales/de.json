@@ -91,18 +91,18 @@
       "operator": "Stadtrat von Edinburgh",
       "history": "Die Sammlung klassischer Denkmäler und Observatorien des Hügels trug dazu bei, den Ruf Edinburghs als Athen des Nordens zu prägen. Der Gipfel zeigt, wie das Netz der Neustadt am Kamm endet.",
       "access": "Freier Außenstopp. Der Zugang folgt allen geposteten Toren oder temporären Schließungen.",
-      "route": "Klettern Sie vom Waterloo Place, umrunden Sie die Gipfeldenkmäler und folgen Sie dann der beschilderten Route zurück in Richtung Regent Road.",
+      "route": "Vom Waterloo Place hinaufsteigen, die Denkmäler auf dem Gipfel umrunden und auf dem ausgeschilderten Weg zur Regent Road zurückgehen.",
       "photoTip": "Blicken Sie nach Westen entlang der Princes Street vom Gipfelweg. Halten Sie sich von Klippenkanten fern und lassen Sie die Wege offen.",
       "detail": {
-        "tagline": "Der Kamm, wo Edinburgh auf seine Skyline trifft",
-        "background": "Calton Hill wurde zu einem Schauplatz für Observatorien und klassische Denkmäler, als Edinburgh nach Osten expandierte. Die Hügelgebäude stehen in kleinen Gruppen, so dass die Lücken zwischen ihnen für die Ansichten ebenso wichtig sind wie die Denkmäler selbst.",
-        "details": "Von der Westterrasse folgen Sie der geraden Linie der Princes Street in Richtung Schloss. Während Sie den Gipfel umrunden, wechselt die Aussicht von kompakten Stadtblöcken zu Arthur's Seat und dem Firth of Forth.",
-        "firstStop": "Beginnen Sie mit dem nach Westen gerichteten Blick über Waterloo Place, bevor Sie zu den Nelson- und Nationaldenkmälern überqueren.",
-        "finalStop": "Fahren Sie weiter in Richtung des Stadtobservatoriums und kehren Sie dann über eine signierte Route zurück, die zu Ihren Füßen passt.",
-        "transport": "Von Waverley aus nutzen Sie die Princes Street und fahren weiter am Waterloo Place vorbei. Vergleichen Sie die signierten Schritte und Pfadanflüge auf der Regent Road, bevor Sie steigen.",
-        "advice": "Der Gipfel ist dem Wind ausgesetzt. Budget Zeit für den Aufstieg und prüfen Sie, ob ein Indoor-Stop bei Collective geöffnet ist, wenn Sie Schutz wünschen.",
-        "question": "Brauche ich ein Ticket für den Hügel?",
-        "answer": "Die öffentlichen Bergwege sind frei. Einzelne Gebäude, Touren und Ausstellungen können ihre eigenen Eröffnungsarrangements haben."
+        "tagline": "Über Edinburgh bis zum Firth of Forth blicken",
+        "background": "Als Edinburgh nach Osten wuchs, entstanden auf dem Calton Hill Sternwarten und klassizistische Denkmäler. Zwischen den Bauwerken öffnen sich immer wieder neue Ausblicke auf die Stadt.",
+        "details": "Von der Westterrasse reicht der Blick entlang der Princes Street bis zum Schloss. Auf der anderen Seite des Gipfels sieht man Arthur’s Seat und den Firth of Forth.",
+        "firstStop": "Beginnen Sie am Aussichtspunkt oberhalb von Waterloo Place und gehen Sie dann zum Nelson Monument und zum National Monument.",
+        "finalStop": "Gehen Sie weiter zur ehemaligen städtischen Sternwarte und nehmen Sie einen ausgeschilderten Weg zurück.",
+        "transport": "Verlassen Sie den Bahnhof Waverley in Richtung Princes Street und gehen Sie weiter zum Waterloo Place. Von dort führen ausgeschilderte Stufen hinauf. Ein weiterer Weg beginnt an der Regent Road.",
+        "advice": "Auf dem Gipfel weht oft Wind. Planen Sie Zeit für den Aufstieg ein. Während der Öffnungszeiten bietet die Galerie Collective eine Pause im geschützten Innenraum.",
+        "question": "Brauche ich für den Calton Hill eine Eintrittskarte?",
+        "answer": "Die öffentlichen Wege sind kostenlos. Für Gebäude, Führungen und Ausstellungen gelten eigene Öffnungszeiten und Zutrittsbedingungen."
       },
       "visit": {
         "kind": "Öffentliche Hügel und Skyline Aussichtspunkt",
@@ -247,7 +247,7 @@
       "visit": {
         "kind": "Nationale Kunstgalerie und schottische Sammlung",
         "duration": "60–120 Minuten",
-        "hours": "Die Nationalgalerien sind in der Regel täglich von 10:00 bis 17:00 Uhr geöffnet. Überprüfen Sie die Feiertags- und Sonderausstellungszeiten separat.",
+        "hours": "Täglich von 10 bis 17 Uhr geöffnet. Letzter Einlass um 16:45 Uhr.",
         "admission": "Der allgemeine Eintritt ist frei. Einige temporäre Ausstellungen kosten.",
         "access": "Der Hügel und die Garteneingänge nähern sich von verschiedenen Ebenen. Überprüfen Sie die Zugangskarte des Betreibers auf die entsprechende Tür.",
         "experience": "Geben Sie der Nationalgalerie einen eigenen Halt auf dem Hügel. Die schottische Sammlung bietet einen starken Ausgangspunkt, während die verschiedenen Eingänge zeigen, wie das Museum in den Hang des Gartens eingebaut ist."
@@ -1553,6 +1553,10 @@
     "Princes Street and The Mound, Edinburgh EH2": "Princes Street / The Mound, Edinburgh EH2",
     "More visitor guides": "Weitere Besuchsführer",
     "Open on Google Maps": "Öffnen bei Google Maps",
-    "Getting here": "Anreise"
+    "Getting here": "Anreise",
+    "What does it cost to visit?": "Was kostet der Besuch?",
+    "How much time should I allow?": "Wie viel Zeit sollte ich einplanen?",
+    "What should I know about access?": "Was sollte ich über den Zugang wissen?",
+    "Where should I stop for photos?": "Wo lohnt sich ein Fotostopp?"
   }
 }
