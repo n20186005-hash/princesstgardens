@@ -119,76 +119,82 @@ export const topics: Record<string, Topic> = {
   },
 
   'east-vs-west': {
-    slug: 'east-vs-west',
-    navLabel: 'East vs West',
-    title:
-      'East vs West Princes Street Gardens | What’s the Difference?',
-    description:
-      'What is the difference between the East and West Princes Street Gardens? Compare the Ross Fountain, Floral Clock, Scott Monument, entrances and the best side to visit.',
-    intro:
-      'Princes Street Gardens are split into two halves by The Mound, an artificial hill carrying roads between Edinburgh’s New Town and Old Town. The two sides feel quite different, so here is how to tell them apart and which to aim for.',
-    updated: 'Last reviewed 8 October 2026',
-    sections: [
+    "slug": "east-vs-west",
+    "navLabel": "East vs West",
+    "title": "East Princes Street Gardens, Edinburgh – East vs West",
+    "description": "Find the Scott Monument from Waverley Bridge, cross The Mound for the Floral Clock and Ross Fountain, and check which ramps suit your route.",
+    "intro": "The Mound divides Princes Street Gardens in Edinburgh. Coming off a train for a quick look at the Scott Monument? Stay east. For the fountain framed by Edinburgh Castle, start west and save yourself a second climb.",
+    "updated": "Reviewed 17 December 2026",
+    "sections": [
       {
-        heading: 'At a glance',
-        table: {
-          columns: ['West Princes Street Gardens', 'East Princes Street Gardens'],
-          rows: [
-            ['Larger half', 'Smaller half'],
-            ['Ross Fountain', 'Scott Monument'],
-            ['Ross Bandstand', 'Next to Waverley station'],
-            ['Floral Clock (near Allan Ramsay Monument)', 'Winter Christmas Market'],
-            ['Wide castle views from the lawn', 'Monuments and flower beds'],
+        "heading": "Choose a side",
+        "table": {
+          "columns": [
+            "West Princes Street Gardens",
+            "East Princes Street Gardens"
           ],
-        },
+          "rows": [
+            [
+              "Ross Fountain",
+              "Scott Monument"
+            ],
+            [
+              "Clock near The Mound",
+              "Beside Waverley station"
+            ],
+            [
+              "Castle views from the lawn",
+              "Monument on Princes Street"
+            ]
+          ]
+        }
       },
       {
-        heading: 'West Princes Street Gardens',
-        paragraphs: [
-          'The larger western half sits below the upper end of Princes Street and The Mound. It is home to the cast-iron Ross Fountain, the Ross Bandstand (the main event stage), and the Floral Clock, which stands near the Allan Ramsay Monument close to The Mound. Its open lawns give some of the most photographed views of Edinburgh Castle.',
-        ],
+        "heading": "East Princes Street Gardens",
+        "paragraphs": [
+          "From Waverley Bridge, turn towards Princes Street and look for the Scott Monument’s pointed spire. If your train leaves soon, retrace your steps to the bridge. Walking west towards the galleries takes you away from the station."
+        ]
       },
       {
-        heading: 'East Princes Street Gardens',
-        paragraphs: [
-          'The smaller eastern half runs alongside Waverley station. Its centrepiece is the Scott Monument, the elaborate Victorian Gothic tower honouring Sir Walter Scott. In winter this side hosts the Edinburgh Christmas Market and the big wheel.',
+        "heading": "West Princes Street Gardens",
+        "paragraphs": [
+          "From the Princes Street end of The Mound, look for the Floral Clock by the Allan Ramsay monument. For a photo of Ross Fountain against the castle, continue west and descend to the lower path. Allow time to climb back to street level."
         ],
+        "note": "Check the council notice before using King’s Stables Road. The gate is listed as closed even though it appears in the Christmas access guide."
       },
       {
-        heading: 'How to walk between them',
-        paragraphs: [
-          'The two halves meet at The Mound. You can walk from one to the other in a few minutes: from the Scott Monument, head west along Princes Street Gardens past the Scottish National Gallery and up onto The Mound, then down into the West Gardens to reach the Floral Clock and Ross Fountain.',
-        ],
-      },
-      {
-        heading: 'Which side should I visit?',
-        paragraphs: [
-          'If you want castle photos, fountains and the Floral Clock, spend time in the West Gardens. If you are arriving by train at Waverley or visiting at Christmas, you will start in the East Gardens. Most visitors simply stroll through both.',
-        ],
-      },
+        "heading": "Crossing The Mound",
+        "paragraphs": [
+          "From the monument, follow the Princes Street pavement west to The Mound. Use the pedestrian crossing and look for an open west gate by the clock. If a lower path is fenced off, stay at street level and follow the posted diversions."
+        ]
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Where is the Floral Clock?',
-        answer:
-          'The Floral Clock is in the West Princes Street Gardens, close to the Allan Ramsay Monument and The Mound — not in the East Gardens. It was first planted in 1903 and is re-planted each summer.',
+        "question": "Which gate should I use for the Christmas market without steps?",
+        "answer": "Edinburgh’s Christmas lists Waverley Bridge and the gate between the galleries on The Mound. At busy times it recommends Waverley Bridge. Ask a steward before joining the queue."
       },
       {
-        question: 'Is the Ross Fountain in the East or West Gardens?',
-        answer:
-          'The Ross Fountain is in the West Princes Street Gardens, near the centre of the park below Princes Street.',
+        "question": "Is the west ramp from Princes Street flat?",
+        "answer": "No. The organiser warns of steep slopes and some cobbles. If you need a gentler approach, check with staff before descending."
       },
       {
-        question: 'Where is the Scott Monument?',
-        answer:
-          'The Scott Monument stands in the East Princes Street Gardens, immediately beside Waverley station and Princes Street.',
+        "question": "Can I enter from King’s Stables Road?",
+        "answer": "The council currently lists this gate as closed to pedestrians and vehicles and directs walkers through St Cuthbert’s churchyard. Check the council notice before relying on the event map. The detour is not confirmed step-free."
       },
       {
-        question: 'Can you walk from one side to the other?',
-        answer:
-          'Yes. The two halves connect at The Mound, and the walk between the Scott Monument and the Ross Fountain takes only a few minutes.',
+        "question": "Does a late event ticket mean I can walk through both gardens?",
+        "answer": "Each garden has its own gates. The council starts closing them before the advertised closing time. Use the organiser’s entrance for your session."
       },
-    ],
+      {
+        "question": "Can I see the Scott Monument without climbing it?",
+        "answer": "Yes. Look up from Princes Street on the east side. A tower visit has separate admission and stairs."
+      },
+      {
+        "question": "Is the Floral Clock on the way to the fountain?",
+        "answer": "Yes, if you enter the west side by The Mound. The clock is near the top, so you can see the seasonal planting without going down to the fountain."
+      }
+    ]
   },
 
   events: {

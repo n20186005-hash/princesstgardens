@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd';
 import { SITE_URL } from '@/lib/seo';
 import type { Topic } from '@/content/topics';
 import type { Locale } from '@/i18n/routing';
-import { guideTopics, guideText } from '@/content/guide-localization';
+import { guidePlace, guideTopics, guideText } from '@/content/guide-localization';
 
 export default function TopicPage({
   topic,
@@ -118,6 +118,20 @@ export default function TopicPage({
                   {p}
                 </p>
               ))}
+
+              {topic.slug === 'east-vs-west' && (i === 1 || i === 2) && (
+                <a className="underline" style={{ color: 'var(--accent)' }}
+                  href={`/${locale}/nearby/${i === 1 ? 'scott-monument' : 'ross-fountain'}`}>
+                  {guidePlace(locale, i === 1 ? 'scott-monument' : 'ross-fountain')?.name
+                    ?? (i === 1 ? 'Scott Monument' : 'Ross Fountain')}
+                </a>
+              )}
+              {topic.slug === 'east-vs-west' && i === 3 && (
+                <p className="flex flex-wrap gap-4" style={{ color: 'var(--accent)' }}>
+                  <a className="underline" href="https://www.edinburghoutdoors.org.uk/directory-record/112/princes-street-gardens">{t('City of Edinburgh Council')}</a>
+                  <a className="underline" href="https://edwinterfest.com/edinburgh-christmas/access">Edinburgh’s Christmas</a>
+                </p>
+              )}
 
               {section.bullets && (
                 <ul className="space-y-2 my-3">

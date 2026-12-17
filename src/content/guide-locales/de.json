@@ -1214,84 +1214,79 @@
     },
     "east-vs-west": {
       "slug": "east-vs-west",
-      "navLabel": "Ost- und Westteil",
-      "title": "Ost- und Westteil der Princes Street Gardens",
-      "description": "Was ist der Unterschied zwischen den Princes Street Gardens? Vergleichen Sie den Rossbrunnen, die Blumenuhr, das Scott Monument, die Eingänge und die beste Seite, die Sie besuchen können.",
-      "intro": "Die Princes Street Gardens sind durch The Mound, einen künstlichen Hügel, der Straßen zwischen Edinburghs New Town und Old Town führt, in zwei Hälften geteilt. Die beiden Seiten fühlen sich ganz anders an, also hier ist, wie man sie auseinander hält und worauf man zielen soll.",
-      "updated": "Zuletzt überprüft am 8. Oktober 2026",
+      "navLabel": "Ost und West",
+      "title": "Princes Street Gardens in Edinburgh – Eingänge im Osten und Westen",
+      "description": "Von der Waverley Bridge zum Scott Monument und über The Mound zur Blumenuhr und zum Ross-Brunnen. Hinweise zu Steigungen und Weihnachtsmarktzugängen.",
+      "intro": "The Mound trennt die beiden Gärten. Wer zwischen zwei Zügen das Scott Monument sehen möchte, bleibt im Osten. Für ein Foto des Brunnens vor der Burg starten Sie am besten im Westen und sparen sich einen zusätzlichen Anstieg.",
+      "updated": "Geprüft am 17. Dezember 2026",
       "sections": [
         {
-          "heading": "Auf einen Blick",
+          "heading": "Welche Seite passt besser?",
           "table": {
             "columns": [
-              "Restaurants in der Nähe von West Princes Street Gardens",
-              "Aktivitäten in der Nähe von East Princes Street Gardens"
+              "Westgarten",
+              "Ostgarten"
             ],
             "rows": [
               [
-                "Größere Hälfte",
-                "Kleinere Hälfte"
+                "Ross-Brunnen",
+                "Scott-Denkmal"
               ],
               [
-                "Rossbrunnen",
-                "Scott Monument"
+                "Blumenuhr bei The Mound",
+                "Direkt am Bahnhof Waverley"
               ],
               [
-                "Ross Bandstand",
-                "Neben der Station Waverley"
-              ],
-              [
-                "Floral Clock (in der Nähe von Allan Ramsay Monument)",
-                "Winter Weihnachtsmarkt"
-              ],
-              [
-                "Weitläufiger Blick auf das Schloss vom Rasen",
-                "Denkmäler und Blumenbeete"
+                "Blick von der Wiese zur Burg",
+                "Denkmal an der Princes Street"
               ]
             ]
           }
         },
         {
-          "heading": "Restaurants in der Nähe von West Princes Street Gardens",
+          "heading": "East Princes Street Gardens",
           "paragraphs": [
-            "Die größere westliche Hälfte befindet sich unterhalb des oberen Endes der Princes Street und des Mound. Es ist die Heimat des gusseisernen Rossbrunnens, des Ross Bandstands (der Hauptveranstaltungsbühne) und der Blumenuhr, die in der Nähe des Allan Ramsay Monuments in der Nähe des Mound steht. Seine offenen Rasenflächen bieten einige der am meisten fotografierten Ansichten von Edinburgh Castle."
+            "Gehen Sie von der Waverley Bridge zur Princes Street und achten Sie auf die Spitze des Scott Monument. Fährt Ihr Zug bald ab, gehen Sie denselben Weg zur Brücke zurück. Richtung Westen zu den Galerien entfernen Sie sich vom Bahnhof."
           ]
         },
         {
-          "heading": "Aktivitäten in der Nähe von East Princes Street Gardens",
+          "heading": "West Princes Street Gardens",
           "paragraphs": [
-            "Die kleinere östliche Hälfte verläuft entlang der Waverley-Station. Sein Herzstück ist das Scott Monument, der aufwendige viktorianische gotische Turm zu Ehren von Sir Walter Scott. Im Winter beherbergt diese Seite den Edinburgher Weihnachtsmarkt und das große Rad."
-          ]
+            "Wo The Mound auf die Princes Street trifft, liegt die Blumenuhr beim Allan-Ramsay-Denkmal. Gehen Sie weiter nach Westen und hinunter zum unteren Weg, um den Ross-Brunnen mit der Burg im Hintergrund zu fotografieren. Planen Sie Zeit für den Aufstieg ein."
+          ],
+          "note": "Der Weihnachtsmarkt nennt den Zugang über die King’s Stables Road. Die Stadt meldet ihn jedoch als gesperrt. Prüfen Sie vorab den städtischen Hinweis."
         },
         {
-          "heading": "Wie man zwischen ihnen geht",
+          "heading": "Über The Mound",
           "paragraphs": [
-            "Die beiden Hälften treffen sich im Mound. Sie können in wenigen Minuten von einem zum anderen gehen: Vom Scott Monument fahren Sie nach Westen entlang der Princes Street Gardens vorbei an der Scottish National Gallery und auf den Mound, dann hinunter in die West Gardens, um die Floral Clock und den Ross Fountain zu erreichen."
-          ]
-        },
-        {
-          "heading": "Welche Seite sollte ich besuchen?",
-          "paragraphs": [
-            "Wenn Sie Burgfotos, Brunnen und die Blumenuhr wünschen, verbringen Sie Zeit in den West Gardens. Wenn Sie mit dem Zug in Waverley ankommen oder zu Weihnachten besuchen, beginnen Sie in den East Gardens. Die meisten Besucher schlendern einfach durch beide."
+            "Folgen Sie vom Denkmal aus dem Gehweg der Princes Street nach Westen. Überqueren Sie The Mound am Fußgängerüberweg und suchen Sie ein offenes Tor bei der Blumenuhr. Ist der untere Weg gesperrt, folgen Sie der Umleitung auf Straßenniveau."
           ]
         }
       ],
       "faq": [
         {
-          "question": "Wo ist die Blumenuhr?",
-          "answer": "Die Blumenuhr befindet sich in den West Princes Street Gardens, in der Nähe des Allan Ramsay Monument und des Mound - nicht in den East Gardens. Es wurde erstmals 1903 gepflanzt und wird jeden Sommer neu gepflanzt."
+          "question": "Wo komme ich stufenlos zum Weihnachtsmarkt?",
+          "answer": "Der Veranstalter nennt die Waverley Bridge und das Tor zwischen den Galerien an The Mound. Bei großem Andrang empfiehlt er die Waverley Bridge. Fragen Sie vor dem Anstellen das Personal."
         },
         {
-          "question": "Ist der Rossbrunnen im Osten oder West Gardens?",
-          "answer": "Der Ross Fountain befindet sich in den West Princes Street Gardens, in der Nähe des Zentrums des Parks unterhalb der Princes Street."
+          "question": "Ist die Rampe von der Princes Street in den Westgarten flach?",
+          "answer": "Die Wege sind steil und stellenweise gepflastert. Fragen Sie vor dem Abstieg nach einer flacheren Strecke, falls Sie eine benötigen."
         },
         {
-          "question": "Wo befindet sich das Scott Monument?",
-          "answer": "Das Scott Monument befindet sich in den East Princes Street Gardens, direkt neben der Waverley Station und der Princes Street."
+          "question": "Ist der Eingang an der King’s Stables Road offen?",
+          "answer": "Die Stadt meldet das Tor für Fußgänger und Fahrzeuge als gesperrt. Zu Fuß verweist sie auf den Kirchhof von St Cuthbert. Prüfen Sie vorab die städtische Meldung zum Veranstaltungsplan. Ob der Umweg stufenlos ist, bleibt offen."
         },
         {
-          "question": "Kannst du von einer Seite zur anderen gehen?",
-          "answer": "Ja. Die beiden Hälften verbinden sich am The Mound, und der Spaziergang zwischen dem Scott Monument und dem Rossbrunnen dauert nur wenige Minuten."
+          "question": "Kann ich mit einer Abendkarte beide Gärten durchqueren?",
+          "answer": "Beide haben eigene Tore. Die Stadt beginnt schon vor der angegebenen Schließzeit, sie zu schließen. Nutzen Sie den für Ihre Veranstaltung ausgewiesenen Eingang."
+        },
+        {
+          "question": "Kann ich das Scott Monument ohne Aufstieg sehen?",
+          "answer": "Ja, von der Princes Street im Osten aus. Für den Turmaufstieg über die Treppen brauchen Sie eine Eintrittskarte."
+        },
+        {
+          "question": "Liegt die Blumenuhr auf dem Weg zum Brunnen?",
+          "answer": "Ja, wenn Sie bei The Mound in den Westgarten gehen. Die saisonale Bepflanzung sehen Sie schon oben, ohne zum Brunnen hinabzugehen."
         }
       ]
     },

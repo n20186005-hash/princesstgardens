@@ -1214,84 +1214,79 @@
     },
     "east-vs-west": {
       "slug": "east-vs-west",
-      "navLabel": "Parties est et ouest",
-      "title": "Jardins de Princes Street, partie est et partie ouest",
-      "description": "Quelle est la différence entre les jardins Est et Ouest de Princes Street? Comparez la fontaine Ross, l'horloge florale, le monument Scott, les entrées et le meilleur côté à visiter.",
-      "intro": "Les jardins Princes Street sont divisés en deux moitiés par The Mound, une colline artificielle transportant des routes entre Edimbourg et la vieille ville. Les deux parties se sentent tout à fait différentes, alors voici comment les distinguer et pour quoi viser.",
-      "updated": "Dernière évaluation 8 octobre 2026",
+      "navLabel": "Est et ouest",
+      "title": "Princes Street Gardens à Édimbourg – entrées est et ouest",
+      "description": "Repérez le Scott Monument depuis Waverley Bridge, puis gagnez l’horloge florale et la fontaine Ross par The Mound. Accès, pentes et marché de Noël.",
+      "intro": "The Mound sépare les deux jardins. Entre deux trains à Édimbourg, restez à l’est pour voir le Scott Monument. Pour photographier la fontaine devant le château, commencez à l’ouest afin de limiter les montées.",
+      "updated": "Vérifié le 17 décembre 2026",
       "sections": [
         {
-          "heading": "En un coup d'oeil",
+          "heading": "Quel côté choisir ?",
           "table": {
             "columns": [
-              "Jardins de la rue West Princes",
-              "Jardins de la rue Princes Est"
+              "Jardin ouest",
+              "Jardin est"
             ],
             "rows": [
               [
-                "Plus grande moitié",
-                "Plus petite moitié"
-              ],
-              [
                 "Fontaine Ross",
-                "Monument Scott"
+                "Monument à Walter Scott"
               ],
               [
-                "Stand de bande Ross",
-                "À côté de la station Waverley"
+                "Horloge florale près de The Mound",
+                "Gare de Waverley toute proche"
               ],
               [
-                "Horloge florale (près du monument Allan Ramsay)",
-                "Marché de Noël d'hiver"
-              ],
-              [
-                "Vue large sur le château depuis la pelouse",
-                "Monuments et lits de fleurs"
+                "Vue sur le château depuis la pelouse",
+                "Monument visible de Princes Street"
               ]
             ]
           }
         },
         {
-          "heading": "Jardins de la rue West Princes",
+          "heading": "East Princes Street Gardens",
           "paragraphs": [
-            "La plus grande moitié ouest se trouve sous l'extrémité supérieure de la rue Princes et de la monticule. Il abrite la fontaine Ross en fonte, le kiosque Ross Bandstand (la scène principale de l'événement) et l'horloge Florale, qui se trouve près du monument Allan Ramsay près de The Mound. Ses pelouses ouvertes donnent quelques-unes des vues les plus photographiées du château d'Édimbourg."
+            "Depuis Waverley Bridge, avancez vers Princes Street en cherchant la flèche du Scott Monument. Si votre train part bientôt, revenez au pont par le même chemin. Vers l’ouest, les galeries vous éloignent de la gare."
           ]
         },
         {
-          "heading": "Jardins de la rue Princes Est",
+          "heading": "West Princes Street Gardens",
           "paragraphs": [
-            "La petite moitié est longe la station Waverley. Sa pièce maîtresse est le Scott Monument, la tour gothique victorienne élaborée qui honore Sir Walter Scott. En hiver, ce côté accueille le marché de Noël d'Édimbourg et la grande roue."
-          ]
+            "Au croisement de The Mound et de Princes Street, repérez l’horloge florale près de la statue d’Allan Ramsay. Continuez vers l’ouest et descendez jusqu’à l’allée basse pour cadrer la fontaine Ross devant le château. Prévoyez le temps de remonter."
+          ],
+          "note": "Le guide de Noël mentionne King’s Stables Road, mais la ville signale cette entrée fermée. Consultez son avis avant de partir."
         },
         {
-          "heading": "Comment marcher entre eux",
+          "heading": "Traverser The Mound",
           "paragraphs": [
-            "Les deux moitiés se rencontrent à la Mound. Vous pourrez marcher de l'un à l'autre en quelques minutes : du Scott Monument, direction ouest le long de Princes Street Gardens après la Scottish National Gallery et jusqu'à The Mound, puis descendre dans les West Gardens pour rejoindre l'horloge florale et la fontaine Ross."
-          ]
-        },
-        {
-          "heading": "De quel côté devrais-je me rendre ?",
-          "paragraphs": [
-            "Si vous voulez des photos de château, des fontaines et l'horloge florale, passez du temps dans les jardins de l'Ouest. Si vous arrivez en train à Waverley ou en visite à Noël, vous commencerez dans les jardins de l'Est. La plupart des visiteurs se promènent simplement à travers les deux."
+            "Du monument, suivez le trottoir de Princes Street vers l’ouest. Traversez The Mound au passage piéton et cherchez une entrée ouverte près de l’horloge. Si l’allée basse est barrée, suivez la déviation au niveau de la rue."
           ]
         }
       ],
       "faq": [
         {
-          "question": "Où est l'horloge florale ?",
-          "answer": "L'horloge florale se trouve dans les jardins de la rue Princes Ouest, à proximité du monument Allan Ramsay et de la monticule, et non dans les jardins de l'Est. Il a été planté pour la première fois en 1903 et est replanté chaque été."
+          "question": "Quelle entrée sans marches choisir pour le marché de Noël ?",
+          "answer": "L’organisateur indique Waverley Bridge et le passage entre les galeries sur The Mound. En cas d’affluence, il conseille Waverley Bridge. Demandez conseil avant de faire la queue."
         },
         {
-          "question": "La fontaine Ross est-elle dans les jardins Est ou Ouest ?",
-          "answer": "La fontaine Ross se trouve dans les jardins de la rue West Princes, près du centre du parc, en dessous de la rue Princes."
+          "question": "La rampe ouest depuis Princes Street est-elle douce ?",
+          "answer": "Les pentes sont fortes et certains tronçons pavés. Si vous cherchez une pente plus douce, renseignez-vous auprès du personnel avant de descendre."
         },
         {
-          "question": "Où est le Scott Monument ?",
-          "answer": "Le Scott Monument se trouve dans les East Princes Street Gardens, juste à côté de la station Waverley et de Princes Street."
+          "question": "Peut-on entrer par King’s Stables Road ?",
+          "answer": "La ville signale cette entrée fermée aux piétons et aux véhicules et renvoie les piétons vers le cimetière de St Cuthbert. Vérifiez son avis avant de suivre le plan du festival. L’absence de marches sur ce détour reste à confirmer."
         },
         {
-          "question": "Pouvez-vous marcher d'un côté à l'autre ?",
-          "answer": "Oui. Les deux moitiés se connectent à The Mound, et la promenade entre le Scott Monument et la fontaine Ross ne prend que quelques minutes."
+          "question": "Un billet du soir permet-il de traverser les deux jardins ?",
+          "answer": "Chaque jardin a ses grilles. La ville commence à les fermer avant l’heure de fermeture annoncée. Rejoignez l’entrée indiquée pour votre séance."
+        },
+        {
+          "question": "Peut-on voir le Scott Monument sans monter ?",
+          "answer": "Oui, depuis Princes Street côté est. L’ascension de la tour est payante et se fait par un escalier."
+        },
+        {
+          "question": "Passe-t-on devant l’horloge en allant à la fontaine ?",
+          "answer": "Oui, en entrant à l’ouest par The Mound. L’horloge se trouve en haut de la pente. Pour voir les plantations de saison, inutile de descendre à la fontaine."
         }
       ]
     },

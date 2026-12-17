@@ -1214,84 +1214,79 @@
     },
     "east-vs-west": {
       "slug": "east-vs-west",
-      "navLabel": "Ogrody wschodnie i zachodnie",
-      "title": "Wschodnie i zachodnie ogrody Princes Street",
-      "description": "Jaka jest różnica między Wschodnim a Zachodnim Ogrodem Princes Street? Porównaj fontannę Rossa, zegar kwiatowy, pomnik Scotta, wejścia i najlepszą stronę do odwiedzenia.",
-      "intro": "Princes Street Gardens dzieli się na dwie połówki przez The Mound, sztuczne wzgórze, które prowadzi drogi pomiędzy Nowym Miastem i Starym Miastem w Edynburgu. Obie strony czują się zupełnie inaczej, więc tutaj jest jak odróżnić je od siebie i do czego dążyć.",
-      "updated": "Ostatni przegląd 8 października 2026",
+      "navLabel": "Wschód i zachód",
+      "title": "Princes Street Gardens w Edynburgu – wejścia do obu ogrodów",
+      "description": "Jak dojść z Waverley Bridge do pomnika Scotta i przez The Mound do zegara kwiatowego i fontanny Rossa. Sprawdź nachylenie alejek i wejścia na jarmark.",
+      "intro": "The Mound dzieli ogrody na dwie części. Jeśli między pociągami chcesz zobaczyć pomnik Scotta, zostań po wschodniej stronie. Aby sfotografować fontannę na tle zamku, zacznij od zachodu i oszczędź sobie dodatkowego podejścia.",
+      "updated": "Sprawdzono 17 grudnia 2026 r.",
       "sections": [
         {
-          "heading": "W mgnieniu oka",
+          "heading": "Którą część wybrać?",
           "table": {
             "columns": [
-              "West Princes Street Gardens",
-              "East Princes Street Gardens"
+              "Ogród zachodni",
+              "Ogród wschodni"
             ],
             "rows": [
               [
-                "Większa połowa",
-                "Mniejsza połowa"
+                "Fontanna Rossa",
+                "Pomnik Waltera Scotta"
               ],
               [
-                "Ross Fountain",
-                "Scott Monument"
+                "Zegar kwiatowy przy The Mound",
+                "Tuż przy stacji Waverley"
               ],
               [
-                "Ross Bandstand",
-                "Obok stacji Waverley"
-              ],
-              [
-                "Zegar kwiatowy (w pobliżu Allan Ramsay Monument)",
-                "Zimowy rynek Bożego Narodzenia"
-              ],
-              [
-                "Szeroki widok na zamek z trawnika",
-                "Zabytki i kwiaty łóżka"
+                "Widok na zamek z trawnika",
+                "Pomnik przy Princes Street"
               ]
             ]
           }
         },
         {
-          "heading": "West Princes Street Gardens",
-          "paragraphs": [
-            "Większa zachodnia połowa znajduje się poniżej górnej części ulicy Princes Street i Kopiec. To jest dom do odlewu-żelaza Ross Fontanna, Ross Bandstand (główny etap imprezy), i zegar kwiatowy, który stoi w pobliżu Allan Ramsay Monument blisko Kopiec. Jego otwarte trawniki dają jedne z najbardziej fotografowanych widoków na zamek w Edynburgu."
-          ]
-        },
-        {
           "heading": "East Princes Street Gardens",
           "paragraphs": [
-            "Mniejsza wschodnia połowa biegnie obok stacji Waverley. Jego głównym elementem jest Scott Monument, wyszukany wiktoriański gotycki wieża uhonorowany Sir Walter Scott. W zimie ta strona jest gospodarzem rynku Bożego Narodzenia w Edynburgu i wielkiego koła."
+            "Z Waverley Bridge idź w stronę Princes Street i wypatruj iglicy pomnika Scotta. Jeśli niedługo odjeżdża twój pociąg, wróć na most tą samą drogą. Idąc na zachód w kierunku galerii, oddalasz się od stacji."
           ]
         },
         {
-          "heading": "Jak chodzić między nimi",
+          "heading": "West Princes Street Gardens",
           "paragraphs": [
-            "Dwie połówki spotykają się w Kopiec. Można przejść się od jednego do drugiego w ciągu kilku minut: od Scott Monument, kieruje się na zachód wzdłuż Princes Street Gardens obok Szkockiej Galerii Narodowej i w górę do Kopiec, a następnie w dół do West Gardens dotrzeć do Zegar kwiatowy i Ross Fontanna."
-          ]
+            "Przy skrzyżowaniu The Mound z Princes Street poszukaj zegara kwiatowego obok pomnika Allana Ramsaya. Idź dalej na zachód i zejdź na dolną alejkę, by ująć w kadrze fontannę Rossa na tle zamku. Zostaw czas na powrót pod górę."
+          ],
+          "note": "Organizator jarmarku wymienia wejście od King’s Stables Road, ale miasto informuje o jego zamknięciu. Przed wyjściem sprawdź komunikat miasta."
         },
         {
-          "heading": "Którą stronę mam odwiedzić?",
+          "heading": "Jak przejść przez The Mound",
           "paragraphs": [
-            "Jeśli chcesz zdjęcia zamku, fontanny i zegar kwiatowy, spędzić czas w West Gardens. Jeśli przyjeżdżasz pociągiem do Waverley lub odwiedzasz Boże Narodzenie, zaczniesz w Ogrodach Wschodnich. Większość odwiedzających po prostu przechadza się po obu stronach."
+            "Od pomnika idź chodnikiem wzdłuż Princes Street na zachód. Przejdź przez The Mound na przejściu dla pieszych i poszukaj otwartej bramy koło zegara. Jeśli dolną alejkę odgrodzono, kieruj się oznaczeniami obejścia na poziomie ulicy."
           ]
         }
       ],
       "faq": [
         {
-          "question": "Gdzie jest zegar kwiatowy?",
-          "answer": "Zegar kwiatowy znajduje się w Ogrodach Ulicznych Książąt Zachodnich, w pobliżu pomnika Allana Ramsaya i Kopiec - nie w Ogrodach Wschodnich. Po raz pierwszy sadzono ją w 1903 roku i każdego lata jest ona ponownie sadzona."
+          "question": "Którędy wejść na jarmark bez schodów?",
+          "answer": "Organizator wskazuje Waverley Bridge oraz bramę między galeriami przy The Mound. Przy dużym ruchu poleca Waverley Bridge. Zanim staniesz w kolejce, zapytaj obsługę."
         },
         {
-          "question": "Czy Ross Fountain jest na wschodzie czy w zachodnich ogrodach?",
-          "answer": "Fontanna Rossa znajduje się w Ogrodach Ulicy Książąt Zachodnich, w pobliżu centrum parku pod Ulicą Książąt."
+          "question": "Czy zjazd z Princes Street do zachodniego ogrodu jest łagodny?",
+          "answer": "Są tam strome odcinki, a część drogi pokrywa bruk. Jeśli potrzebujesz łagodniejszego zjazdu, zapytaj obsługę przed zejściem."
         },
         {
-          "question": "Gdzie jest Pomnik Scotta?",
-          "answer": "Scott Monument znajduje się w East Princes Street Gardens, tuż obok stacji Waverley i Princes Street."
+          "question": "Czy można wejść od King’s Stables Road?",
+          "answer": "Miasto informuje o zamknięciu bramy dla pieszych i pojazdów. Pieszych kieruje przez cmentarz przy kościele St Cuthbert. Zanim skorzystasz z mapy imprezy, sprawdź komunikat miasta. Nie potwierdzono, czy obejście jest wolne od schodów."
         },
         {
-          "question": "Możesz iść z jednej strony na drugą?",
-          "answer": "Tak. Dwie połówki łączą się w Kopiec, a spacer pomiędzy Scott Monument i Ross Fountain zajmuje tylko kilka minut."
+          "question": "Czy bilet na wieczór pozwala przejść przez oba ogrody?",
+          "answer": "Każdy ogród ma własne bramy. Miasto zaczyna je zamykać przed podaną godziną zamknięcia. Skorzystaj z wejścia wskazanego przez organizatora na daną godzinę."
+        },
+        {
+          "question": "Czy można zobaczyć pomnik Scotta bez wchodzenia na wieżę?",
+          "answer": "Tak, z Princes Street po wschodniej stronie. Na wieżę prowadzą schody, a wstęp wymaga biletu."
+        },
+        {
+          "question": "Czy w drodze do fontanny mija się zegar kwiatowy?",
+          "answer": "Tak, jeśli wchodzisz do zachodniego ogrodu od The Mound. Zegar jest na górze, więc sezonowe nasadzenia można obejrzeć bez schodzenia do fontanny."
         }
       ]
     },
