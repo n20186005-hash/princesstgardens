@@ -2,6 +2,9 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "princesstgardens",
   "main": ".open-next/worker.js",
+  "build": {
+    "command": "npx opennextjs-cloudflare build --skipNextBuild"
+  },
   "compatibility_date": "2026-12-10",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "observability": {
