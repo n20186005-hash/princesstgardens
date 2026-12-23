@@ -299,8 +299,16 @@
         "content": "Cuando visitas nuestro sitio web, podemos recopilar automáticamente información básica sobre tu dispositivo, navegador y comportamiento de navegación para ofrecerte una mejor experiencia. Esta información no contiene tu identidad personal."
       },
       {
-        "title": "Uso de cookies",
-        "content": "Utilizamos cookies para analizar el tráfico del sitio y optimizar su contenido. Puedes gestionar tus preferencias en cualquier momento mediante la opción de Configuración de cookies en la parte inferior del sitio."
+        "title": "Cookies y almacenamiento del navegador",
+        "content": "Usamos una cookie para recordar tu idioma. Tu navegador también guarda en este dispositivo el tema visual y las opciones de configuración de cookies."
+      },
+      {
+        "title": "Cloudflare Web Analytics",
+        "content": "Usamos Cloudflare Web Analytics para medir las cargas de página y el rendimiento. El script de Cloudflare recopila estas métricas sin cookies de analítica y funciona con independencia de las preferencias guardadas en la configuración de cookies.",
+        "link": {
+          "href": "https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/",
+          "label": "Consulta cómo recopila datos Cloudflare Web Analytics."
+        }
       },
       {
         "title": "Seguridad y protección de datos",
@@ -328,7 +336,7 @@
   },
   "cookieSettings": {
     "title": "Configuración de cookies",
-    "description": "Gestiona tus preferencias de cookies.",
+    "description": "Guarda tus preferencias de analítica y marketing en este navegador. Cloudflare Web Analytics funciona de forma independiente de estos interruptores.",
     "essential": {
       "title": "Cookies esenciales",
       "description": "Necesarias para las funciones básicas del sitio y no se pueden desactivar.",
@@ -336,11 +344,11 @@
     },
     "analytics": {
       "title": "Analítica",
-      "description": "Nos ayudan a entender el comportamiento de los visitantes y mejorar el sitio."
+      "description": "Guarda tu preferencia de analítica en este navegador."
     },
     "marketing": {
       "title": "Marketing",
-      "description": "Se utilizan para el seguimiento entre sitios y la entrega de anuncios personalizados."
+      "description": "Guarda tu preferencia de marketing en este navegador."
     },
     "save": "Guardar preferencias",
     "saved": "¡Preferencias guardadas!"

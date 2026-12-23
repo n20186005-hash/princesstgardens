@@ -299,8 +299,16 @@
         "content": "Podczas odwiedzania naszej strony możemy automatycznie zbierać podstawowe informacje o Twoim urządzeniu, przeglądarce i zachowaniu podczas przeglądania, aby zapewnić lepsze doświadczenie użytkownika. Informacje te nie zawierają Twojej tożsamości."
       },
       {
-        "title": "Użycie plików cookie",
-        "content": "Używamy plików cookie do analizy ruchu na stronie i optymalizacji jej treści. Możesz w każdej chwili zarządzać swoimi preferencjami za pomocą opcji Ustawienia plików cookie na dole naszej strony."
+        "title": "Pliki cookie i pamięć przeglądarki",
+        "content": "Używamy pliku cookie do zapamiętania wybranego języka. Przeglądarka zapisuje też na tym urządzeniu motyw oraz preferencje z ustawień plików cookie."
+      },
+      {
+        "title": "Cloudflare Web Analytics",
+        "content": "Korzystamy z Cloudflare Web Analytics, aby mierzyć wczytywanie i wydajność stron. Skrypt Cloudflare zbiera te pomiary bez analitycznych plików cookie i działa niezależnie od preferencji zapisanych w ustawieniach plików cookie.",
+        "link": {
+          "href": "https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/",
+          "label": "Dowiedz się, jak Cloudflare Web Analytics zbiera dane."
+        }
       },
       {
         "title": "Bezpieczeństwo i ochrona danych",
@@ -328,7 +336,7 @@
   },
   "cookieSettings": {
     "title": "Ustawienia plików cookie",
-    "description": "Zarządzaj swoimi preferencjami dotyczącymi plików cookie.",
+    "description": "Zapisz preferencje analityczne i marketingowe w tej przeglądarce. Cloudflare Web Analytics działa niezależnie od tych przełączników.",
     "essential": {
       "title": "Niezbędne pliki cookie",
       "description": "Wymagane do podstawowego działania strony, nie można ich wyłączyć.",
@@ -336,11 +344,11 @@
     },
     "analytics": {
       "title": "Analityka",
-      "description": "Pomagają nam zrozumieć zachowanie odwiedzających i ulepszać stronę."
+      "description": "Zapisuje preferencję analityczną w tej przeglądarce."
     },
     "marketing": {
       "title": "Marketing",
-      "description": "Używane do śledzenia między witrynami i personalizowanego dostarczania reklam."
+      "description": "Zapisuje preferencję marketingową w tej przeglądarce."
     },
     "save": "Zapisz preferencje",
     "saved": "Preferencje zapisane!"

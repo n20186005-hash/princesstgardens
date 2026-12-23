@@ -215,6 +215,33 @@ export default async function Page(props: Props) {
                 <li className="pl-2">{detail.firstStop}</li>
                 <li className="pl-2">{detail.finalStop}</li>
               </ol>
+              {locale === 'en' && place.slug === 'royal-mile' && (
+                <>
+                  <h3 className="text-xl font-semibold" style={{ color: 'var(--text-primary)' }}>Self-guided walk to the Scott Monument</h3>
+                  <p>
+                    Start near St Giles’ Cathedral on High Street. Walk down Cockburn Street and cross Waverley Bridge towards Princes Street.
+                    Turn left on Princes Street for the Scott Monument in East Princes Street Gardens. You can follow this route for free.
+                  </p>
+                  <div className="space-y-3 rounded-xl border p-5 sm:p-7" style={{ background: 'var(--bg-secondary)', borderColor: 'var(--border-color)' }}>
+                    <h3 className="text-xl font-semibold" style={{ color: 'var(--text-primary)' }}>Ad · Guided Royal Mile and Old Town walk</h3>
+                    <p id="viator-disclosure">We earn a commission on eligible bookings made through this Viator link.</p>
+                    <p>
+                      This English-language walking tour lasts about three hours and takes up to 12 people.
+                      Meet outside the central entrance of Usher Hall on Lothian Road five minutes before departure.
+                      The tour ends by the Scott Monument in East Princes Street Gardens.
+                      You’ll need separate tickets to go inside Edinburgh Castle or climb the Scott Monument.
+                    </p>
+                    <a
+                      href="https://www.viator.com/tours/Edinburgh/Edinburgh-Guided-Tour/d739-8613P1?pid=P00339361&amp;mcid=42383&amp;medium=link&amp;campaign=princesstgardens"
+                      rel="sponsored"
+                      aria-describedby="viator-disclosure"
+                      className="inline-flex min-h-[64px] w-full items-center justify-center rounded-xl bg-nature-800 px-6 py-3 text-center text-[18px] font-bold text-white hover:bg-nature-700 focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-nature-800 sm:w-auto sm:min-w-[280px] dark:focus-visible:outline-sand-300"
+                    >
+                      Check tour availability on Viator
+                    </a>
+                  </div>
+                </>
+              )}
             </GuideSection>
 
             <GuideSection id="visitor-notes" title={t('Before you go')}>

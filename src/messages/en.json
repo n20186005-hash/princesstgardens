@@ -304,12 +304,28 @@
         "content": "When you visit our website, we may automatically collect basic information about your device, browser, and browsing behavior to provide a better user experience. This information does not contain your personal identity."
       },
       {
-        "title": "Use of Cookies",
-        "content": "We use cookies to analyze website traffic and optimize page content. You can manage your preferences at any time through the Cookie Settings option at the bottom of our site."
+        "title": "Cookies and browser storage",
+        "content": "We use a cookie to remember your language. Your browser also stores your theme and Cookie Settings choices on this device."
+      },
+      {
+        "title": "Cloudflare Web Analytics",
+        "content": "We use Cloudflare Web Analytics to measure page loads and performance. Cloudflare’s Web Analytics beacon collects these measurements without analytics cookies and operates independently of the preferences stored in Cookie Settings.",
+        "link": {
+          "href": "https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/",
+          "label": "Read how Cloudflare Web Analytics collects data."
+        }
       },
       {
         "title": "Data Security and Protection",
         "content": "We are committed to protecting the security of your privacy data and will not sell, rent, or trade your browsing data to any third-party commercial organizations."
+      },
+      {
+        "title": "Viator affiliate link",
+        "content": "The English Royal Mile guide contains a paid affiliate link to Viator. When you follow the link, Viator receives referral information and may use cookies on its site to credit eligible bookings to us. Viator handles any personal and payment information you enter on its site.",
+        "link": {
+          "href": "https://www.viator.com/support/privacyPolicy",
+          "label": "Read Viator’s Privacy and Cookies Statement."
+        }
       }
     ]
   },
@@ -333,7 +349,7 @@
   },
   "cookieSettings": {
     "title": "Cookie Settings",
-    "description": "Manage your cookie preferences.",
+    "description": "Save analytics and marketing preferences in this browser. Cloudflare Web Analytics operates independently of these switches.",
     "essential": {
       "title": "Essential Cookies",
       "description": "Required for basic website functionality and cannot be switched off.",
@@ -341,11 +357,11 @@
     },
     "analytics": {
       "title": "Analytics",
-      "description": "Help us understand visitor behavior and improve the website."
+      "description": "Stores your analytics preference in this browser."
     },
     "marketing": {
       "title": "Marketing",
-      "description": "Used for cross-site tracking and personalized ad delivery."
+      "description": "Stores your marketing preference in this browser."
     },
     "save": "Save Preferences",
     "saved": "Preferences saved!"

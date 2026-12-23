@@ -298,8 +298,16 @@
         "content": "当您访问我们的网站时，我们可能会自动收集有关您设备、浏览器和浏览行为的基本信息，以便为您提供更好的用户体验。这些信息不包含您的身份特征。"
       },
       {
-        "title": "Cookie 的使用",
-        "content": "我们使用 Cookie 来分析网站流量并优化页面内容。您可以通过本站底部的 Cookie 设置选项来随时管理您的偏好。"
+        "title": "Cookie 和浏览器存储",
+        "content": "我们使用 Cookie 记住您的语言选择。浏览器也会在此设备上保存您的主题和 Cookie 设置偏好。"
+      },
+      {
+        "title": "Cloudflare Web Analytics",
+        "content": "我们使用 Cloudflare Web Analytics 衡量页面加载和性能。Cloudflare 的测量脚本无需使用分析 Cookie 即可收集这些指标，其运行独立于 Cookie 设置中保存的偏好。",
+        "link": {
+          "href": "https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/",
+          "label": "了解 Cloudflare Web Analytics 如何收集数据。"
+        }
       },
       {
         "title": "数据安全与保护",
@@ -327,7 +335,7 @@
   },
   "cookieSettings": {
     "title": "Cookie 设置",
-    "description": "管理您的Cookie偏好。",
+    "description": "在此浏览器中保存分析和营销偏好。Cloudflare Web Analytics 独立于这些开关运行。",
     "essential": {
       "title": "必要的Cookie",
       "description": "基本网站功能所需，无法关闭。",
@@ -335,11 +343,11 @@
     },
     "analytics": {
       "title": "分析",
-      "description": "帮助我们了解访客行为并改进网站。"
+      "description": "在此浏览器中保存您的分析偏好。"
     },
     "marketing": {
       "title": "营销",
-      "description": "用于跨网站跟踪和个性化广告展示。"
+      "description": "在此浏览器中保存您的营销偏好。"
     },
     "save": "保存设置",
     "saved": "设置已保存！"

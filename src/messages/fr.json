@@ -299,8 +299,16 @@
         "content": "Lorsque vous visitez notre site, nous pouvons collecter automatiquement des informations de base sur votre appareil, votre navigateur et votre comportement de navigation afin d'offrir une meilleure expérience. Ces informations ne contiennent pas votre identité personnelle."
       },
       {
-        "title": "Utilisation des cookies",
-        "content": "Nous utilisons des cookies pour analyser le trafic du site et optimiser son contenu. Vous pouvez gérer vos préférences à tout moment via l'option Paramètres des cookies en bas du site."
+        "title": "Cookies et stockage du navigateur",
+        "content": "Nous utilisons un cookie pour mémoriser votre langue. Votre navigateur enregistre aussi sur cet appareil votre thème et vos paramètres de cookies."
+      },
+      {
+        "title": "Cloudflare Web Analytics",
+        "content": "Nous utilisons Cloudflare Web Analytics pour mesurer le chargement et les performances des pages. Le script de Cloudflare recueille ces mesures sans cookies d’analyse et fonctionne indépendamment des préférences enregistrées dans les paramètres des cookies.",
+        "link": {
+          "href": "https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/",
+          "label": "Découvrez comment Cloudflare Web Analytics collecte les données."
+        }
       },
       {
         "title": "Sécurité et protection des données",
@@ -328,7 +336,7 @@
   },
   "cookieSettings": {
     "title": "Paramètres des cookies",
-    "description": "Gérez vos préférences de cookies.",
+    "description": "Enregistrez vos préférences d’analyse et de marketing dans ce navigateur. Cloudflare Web Analytics fonctionne indépendamment de ces réglages.",
     "essential": {
       "title": "Cookies essentiels",
       "description": "Nécessaires au fonctionnement de base du site et ne peuvent être désactivés.",
@@ -336,11 +344,11 @@
     },
     "analytics": {
       "title": "Analytique",
-      "description": "Nous aident à comprendre le comportement des visiteurs et à améliorer le site."
+      "description": "Enregistre votre préférence d’analyse dans ce navigateur."
     },
     "marketing": {
       "title": "Marketing",
-      "description": "Utilisés pour le suivi intersites et la diffusion de publicités personnalisées."
+      "description": "Enregistre votre préférence de marketing dans ce navigateur."
     },
     "save": "Enregistrer les préférences",
     "saved": "Préférences enregistrées !"
